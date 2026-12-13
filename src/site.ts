@@ -12,16 +12,19 @@ export const site = {
 
   // Headline figures shown on the home page and Work With Me. Update monthly.
   // Stitched from the dated exports in D:\amyzingfinds_ data (1 Jan – 24 Oct 2026). Update after each export.
+  // 13 Dec 2026: updated from dashboard screenshots (30 days to 12 Dec), not a full export.
+  // Figures marked "+" are floors: the stitched total to 24 Oct plus the newer dashboard windows.
+  // Restitch from a full export (daily data 25 Oct onwards) to replace them with exact totals.
   stats: {
-    asOf: '25 October 2026',
-    window: '1 July – 24 October 2026',
-    viewsSinceJuly: '2.4M',
-    viewersSinceJuly: '1.6M',
-    bestThirtyDays: '1.14M', // 22 Sep – 21 Oct
-    interactions: '179K',
+    asOf: '13 December 2026',
+    window: '1 July – 12 December 2026',
+    viewsSinceJuly: '4.7M+', // 2.36M to 24 Oct + at least 0.32M (25 Oct – 12 Nov) + 2.00M (13 Nov – 12 Dec)
+    viewersSinceJuly: '1.6M+', // to 24 Oct; a further 1.1M viewers in the 30 days to 12 Dec (overlap unknown)
+    bestThirtyDays: '2.0M', // 13 Nov – 12 Dec (2,002,380)
+    interactions: '340K+', // 179K to 24 Oct + 163K in the 30 days to 12 Dec
     interactionRate: '9%',
-    newFollowers: '+4,900', // 2026 to date
-    topReel: '443K',
+    newFollowers: '+7,000', // 2026 to date; 7,662 followers on 12 Dec
+    topReel: '473K', // as on the rate card
     bestDay: '206K',
     daysOver50k: '11',
     women: '74%',
