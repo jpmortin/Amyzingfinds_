@@ -24,7 +24,7 @@ export const site = {
     interactions: '340K+', // 179K to 24 Oct + 163K in the 30 days to 12 Dec
     interactionRate: '9%',
     newFollowers: '+7,000', // 2026 to date; 7,662 followers on 12 Dec
-    topReel: '473K', // as on the rate card
+    topReel: '1.36M', // Christmas Book Flood (Jólabókaflóð) reel, 1,356,144 views on 13 Dec
     bestDay: '206K',
     daysOver50k: '11',
     women: '74%',
