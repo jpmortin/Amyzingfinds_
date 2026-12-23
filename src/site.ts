@@ -16,14 +16,14 @@ export const site = {
   // Figures marked "+" are floors: the stitched total to 24 Oct plus the newer dashboard windows.
   // Restitch from a full export (daily data 25 Oct onwards) to replace them with exact totals.
   stats: {
-    asOf: '19 December 2026',
-    window: '1 July – 12 December 2026',
-    viewsSinceJuly: '4.7M+', // 2.36M to 24 Oct + at least 0.32M (25 Oct – 12 Nov) + 2.00M (13 Nov – 12 Dec)
+    asOf: '23 December 2026',
+    window: '1 July – 22 December 2026',
+    viewsSinceJuly: '5.9M+', // 2.36M to 24 Oct + about 0.49M (25 Oct – 22 Nov, from the dashboard's previous-period comparison) + 3.10M (23 Nov – 22 Dec)
     viewersSinceJuly: '1.6M+', // to 24 Oct; a further 1.1M viewers in the 30 days to 12 Dec (overlap unknown)
-    bestThirtyDays: '2.5M', // 19 Nov – 18 Dec 2026: 2,548,520 (dashboard screenshot 19 Dec) (was 2,002,380 for 13 Nov – 12 Dec)
+    bestThirtyDays: '3.1M', // 23 Nov – 22 Dec 2026: 3,104,965 (dashboard screenshot 23 Dec)
     interactions: '390K+', // 179K to 24 Oct + 213.6K in 19 Nov – 18 Dec (reels 211K, posts 2.3K, stories 260; dashboard 19 Dec)
     interactionRate: '9%',
-    newFollowers: '+7,400', // 2026 to date; 8,109 followers on 19 Dec
+    newFollowers: '+8,000', // 2026 to date; 8,716 followers on 23 Dec
     topReel: '1.36M', // Christmas Book Flood (Jólabókaflóð) reel, 1,356,144 views on 13 Dec
     bestDay: '206K',
     daysOver50k: '11',
